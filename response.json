@@ -1,0 +1,1 @@
+{"statusCode":200,"body":"{\"data\":{\"id\":\"order-00003\",\"orderNumber\":\"ORD-00001\",\"customer\":\"John Doe\",\"total\":299.99,\"items\":[{\"sku\":\"ABC123\",\"quantity\":2},{\"sku\":\"XYZ789\",\"quantity\":1}],\"timestamp\":\"2025-11-24T10:30:00Z\"}}"}

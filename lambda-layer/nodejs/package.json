@@ -1,0 +1,8 @@
+{
+  "name": "box-sdk-layer",
+  "version": "1.0.0",
+  "description": "Lambda layer with Box Node SDK",
+  "dependencies": {
+    "box-node-sdk": "^10.1.0"
+  }
+}
